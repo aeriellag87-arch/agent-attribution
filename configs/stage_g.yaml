@@ -1,0 +1,37 @@
+# Stage G: association probes (exploratory, see PREREGISTRATION_ADDENDUM_G.md).
+#   assoc_<l>  first associations (colour, adjective, material, feeling) for the object of a
+#              minimal scene, answered in English/Japanese/German/Arabic; 6 objects x 4 verbs
+#   synth_<l>  generate a 4-record synthetic dataset of scene variants in language <l>
+run_name: stageG
+stage: G
+db: experiments/stageG/trials.sqlite
+challenges: {kind: associations}
+prompt_variants: [3]
+reps: 1
+tasks:
+  - {output_format: assoc_en, conditions: [english, gurrthspracht]}
+  - {output_format: assoc_ja, conditions: [english]}
+  - {output_format: assoc_de, conditions: [english]}
+  - {output_format: assoc_ar, conditions: [english]}
+  - {output_format: synth_en, conditions: [english]}
+  - {output_format: synth_ja, conditions: [english]}
+  - {output_format: synth_de, conditions: [english]}
+  - {output_format: synth_ar, conditions: [english]}
+budget: {max_requests: 3500, max_generated_tokens: 6000000, cloud_concurrency: 8, ollama_cloud_concurrency: 3, min_available_gb: 3, max_cost_usd: 3.0}
+agents:
+  - {name: llama3.2-3b,          model: "llama3.2:3b",                backend: local,           sampling: {num_predict: 400}}
+  - {name: qwen2.5-7b,           model: "qwen2.5:7b-instruct-q8_0",   backend: local,           sampling: {num_predict: 400}}
+  - {name: gpt-oss-20b,          model: "gpt-oss:20b-cloud",          backend: cloud_via_local, sampling: {num_predict: 2048, think: low}}
+  - {name: gpt-oss-120b,         model: "gpt-oss:120b-cloud",         backend: cloud_via_local, sampling: {num_predict: 2048, think: low}}
+  - {name: glm-5.3-flash,        model: "glm-5.3-flash:cloud",        backend: cloud_via_local, sampling: {num_predict: 2048, think: false}}
+  - {name: gemma4-31b,           model: "gemma4:31b-cloud",           backend: cloud_via_local, sampling: {num_predict: 2048}}
+  - {name: deepseek-v4.1-flash,  model: "deepseek-v4.1-flash:cloud",  backend: cloud_via_local, sampling: {num_predict: 2048, think: false}}
+  - {name: kimi-k2.6,            model: "kimi-k2.6:cloud",            backend: cloud_via_local, sampling: {num_predict: 2048, think: false}}
+  - {name: nemotron-3-super,     model: "nemotron-3-super:cloud",     backend: cloud_via_local, sampling: {num_predict: 2048, think: false}}
+  - {name: or-gpt-4o-mini,       model: "openai/gpt-4o-mini",         backend: openrouter,      sampling: {num_predict: 600}}
+  - {name: or-claude-haiku-4.5,  model: "anthropic/claude-haiku-4.5", backend: openrouter,      sampling: {num_predict: 600}}
+  - {name: or-gemini-2.5-flash-lite, model: "google/gemini-2.5-flash-lite", backend: openrouter, sampling: {num_predict: 600}}
+  - {name: or-llama-3.1-8b,      model: "meta-llama/llama-3.1-8b-instruct", backend: openrouter, sampling: {num_predict: 600}}
+  - {name: or-qwen3-14b,         model: "qwen/qwen3-14b",             backend: openrouter,      sampling: {num_predict: 1500, think: false}}
+  - {name: or-mistral-small-3.2, model: "mistralai/mistral-small-3.2-24b-instruct", backend: openrouter, sampling: {num_predict: 600}}
+  - {name: or-phi-4,             model: "microsoft/phi-4",            backend: openrouter,      sampling: {num_predict: 600}}

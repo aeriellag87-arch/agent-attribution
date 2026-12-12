@@ -1,0 +1,19 @@
+% Probe and attribution pipeline
+\begin{tikzpicture}[
+  node distance=3mm and 4mm,
+  box/.style={draw=rule, fill=boxbg, rounded corners=2pt, align=center, font=\scriptsize, inner sep=3pt, minimum height=8mm},
+  hl/.style={box, draw=accent, line width=0.6pt},
+  arr/.style={-{Stealth[length=1.6mm]}, color=muted, line width=0.5pt}]
+  \node[box] (frame) {semantic frame\\{\tiny actor, action, object, \ldots}};
+  \node[box, right=of frame] (render) {render\\{\tiny English / code-switch /}\\{\tiny \textbf{Gurrthspracht} / synthetic}};
+  \node[hl, right=of render] (probe) {free probe\\{\tiny word bank only;}\\{\tiny no property names}};
+  \node[box, right=of probe] (agent) {frozen agent\\{\tiny model + system prompt}\\{\tiny + memory/RAG + stack}};
+  \node[box, right=of agent] (raw) {raw output\\{\tiny JSON or prose,}\\{\tiny never repaired}};
+  \node[hl, below=6mm of raw] (order) {realisation order\\{\tiny position of each fact}};
+  \node[box, left=of order] (feat) {features\\{\tiny precedence, position,}\\{\tiny anchoring $\tau$, format}};
+  \node[box, left=of feat] (clf) {grouped-CV classifier\\{\tiny batch $k$, open-set,}\\{\tiny abstain}};
+  \node[box, left=of clf] (out) {attribution\\{\tiny distribution or}\\{\tiny INCONCLUSIVE}};
+  \draw[arr] (frame) -- (render); \draw[arr] (render) -- (probe); \draw[arr] (probe) -- (agent);
+  \draw[arr] (agent) -- (raw); \draw[arr] (raw) -- (order); \draw[arr] (order) -- (feat);
+  \draw[arr] (feat) -- (clf); \draw[arr] (clf) -- (out);
+\end{tikzpicture}

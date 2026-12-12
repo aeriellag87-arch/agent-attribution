@@ -1,0 +1,45 @@
+[project]
+name = "gurrthspracht"
+version = "0.1.0"
+description = "Agent attribution from structural generation ordering (Ollama + LangChain lab)"
+readme = "README.md"
+authors = [
+    { name = "rng-ops", email = "rng@infrasim.org" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "faiss-cpu>=1.16.1",
+    "jsonschema>=4.26.0",
+    "langchain>=1.6.0",
+    "langchain-chroma>=1.2.0",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.4",
+    "langchain-ollama>=1.2.0",
+    "langgraph>=1.3.2",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "ollama>=0.6.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "psutil>=7.2.2",
+    "pyarrow>=26.0.1",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.4",
+    "qdrant-client>=1.20.1",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "streamlit>=1.68.0",
+    "typer>=0.29.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.13.14,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[project.scripts]
+gurrthspracht = "gurrthspracht.cli:app"

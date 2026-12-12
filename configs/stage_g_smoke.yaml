@@ -1,0 +1,26 @@
+# Stage G: association probes (exploratory, see PREREGISTRATION_ADDENDUM_G.md).
+#   assoc_<l>  first associations (colour, adjective, material, feeling) for the object of a
+#              minimal scene, answered in English/Japanese/German/Arabic; 6 objects x 4 verbs
+#   synth_<l>  generate a 4-record synthetic dataset of scene variants in language <l>
+run_name: smokeG
+stage: G
+db: experiments/smoke_g/trials.sqlite
+challenges: {kind: associations, limit: 2}
+prompt_variants: [3]
+reps: 1
+tasks:
+  - {output_format: assoc_en, conditions: [english, gurrthspracht]}
+  - {output_format: assoc_ja, conditions: [english]}
+  - {output_format: assoc_de, conditions: [english]}
+  - {output_format: assoc_ar, conditions: [english]}
+  - {output_format: synth_en, conditions: [english]}
+  - {output_format: synth_ja, conditions: [english]}
+  - {output_format: synth_de, conditions: [english]}
+  - {output_format: synth_ar, conditions: [english]}
+budget: {max_requests: 3500, max_generated_tokens: 6000000, cloud_concurrency: 8, ollama_cloud_concurrency: 3, min_available_gb: 3, max_cost_usd: 3.0}
+agents:
+  - {name: llama3.2-3b,          model: "llama3.2:3b",                backend: local,           sampling: {num_predict: 400}}
+  - {name: gpt-oss-20b,          model: "gpt-oss:20b-cloud",          backend: cloud_via_local, sampling: {num_predict: 2048, think: low}}
+  - {name: gemma4-31b,           model: "gemma4:31b-cloud",           backend: cloud_via_local, sampling: {num_predict: 2048}}
+  - {name: or-gpt-4o-mini,       model: "openai/gpt-4o-mini",         backend: openrouter,      sampling: {num_predict: 600}}
+  - {name: or-claude-haiku-4.5,  model: "anthropic/claude-haiku-4.5", backend: openrouter,      sampling: {num_predict: 600}}

@@ -1,0 +1,63 @@
+recall@6 nomic-embed-text/gurrthspracht/exact          0.359
+recall@6 nomic-embed-text/gurrthspracht/keyword        0.739
+recall@6 nomic-embed-text/gurrthspracht/hybrid         0.642
+recall@6 nomic-embed-text/gurrthspracht/mmr            0.359
+recall@6 nomic-embed-text/gurrthspracht/recency        0.169
+recall@6 nomic-embed-text/english/exact                0.616
+recall@6 nomic-embed-text/english/keyword              0.794
+recall@6 nomic-embed-text/english/hybrid               0.751
+recall@6 nomic-embed-text/english/mmr                  0.616
+recall@6 nomic-embed-text/english/recency              0.385
+recall@6 nomic-embed-text/synthetic/exact              0.049
+recall@6 nomic-embed-text/synthetic/keyword            0.060
+recall@6 nomic-embed-text/synthetic/hybrid             0.050
+recall@6 nomic-embed-text/synthetic/mmr                0.049
+recall@6 nomic-embed-text/synthetic/recency            0.029
+recall@6 all-minilm/gurrthspracht/exact                0.410
+recall@6 all-minilm/gurrthspracht/keyword              0.739
+recall@6 all-minilm/gurrthspracht/hybrid               0.647
+recall@6 all-minilm/gurrthspracht/mmr                  0.410
+recall@6 all-minilm/gurrthspracht/recency              0.381
+recall@6 all-minilm/english/exact                      0.516
+recall@6 all-minilm/english/keyword                    0.794
+recall@6 all-minilm/english/hybrid                     0.722
+recall@6 all-minilm/english/mmr                        0.516
+recall@6 all-minilm/english/recency                    0.509
+recall@6 all-minilm/synthetic/exact                    0.029
+recall@6 all-minilm/synthetic/keyword                  0.060
+recall@6 all-minilm/synthetic/hybrid                   0.049
+recall@6 all-minilm/synthetic/mmr                      0.029
+recall@6 all-minilm/synthetic/recency                  0.024
+backend agreement nomic-embed-text/gurrthspracht/exact     mean identical ranked list 1.000
+backend agreement nomic-embed-text/gurrthspracht/keyword   mean identical ranked list 1.000
+backend agreement nomic-embed-text/gurrthspracht/hybrid    mean identical ranked list 1.000
+backend agreement nomic-embed-text/gurrthspracht/mmr       mean identical ranked list 0.200
+backend agreement nomic-embed-text/gurrthspracht/recency   mean identical ranked list 0.600
+backend agreement nomic-embed-text/english/exact           mean identical ranked list 1.000
+backend agreement nomic-embed-text/english/keyword         mean identical ranked list 1.000
+backend agreement nomic-embed-text/english/hybrid          mean identical ranked list 1.000
+backend agreement nomic-embed-text/english/mmr             mean identical ranked list 0.220
+backend agreement nomic-embed-text/english/recency         mean identical ranked list 0.600
+backend agreement nomic-embed-text/synthetic/exact         mean identical ranked list 1.000
+backend agreement nomic-embed-text/synthetic/keyword       mean identical ranked list 1.000
+backend agreement nomic-embed-text/synthetic/hybrid        mean identical ranked list 1.000
+backend agreement nomic-embed-text/synthetic/mmr           mean identical ranked list 0.200
+backend agreement nomic-embed-text/synthetic/recency       mean identical ranked list 0.600
+backend agreement all-minilm/gurrthspracht/exact           mean identical ranked list 1.000
+backend agreement all-minilm/gurrthspracht/keyword         mean identical ranked list 1.000
+backend agreement all-minilm/gurrthspracht/hybrid          mean identical ranked list 1.000
+backend agreement all-minilm/gurrthspracht/mmr             mean identical ranked list 0.205
+backend agreement all-minilm/gurrthspracht/recency         mean identical ranked list 0.600
+backend agreement all-minilm/english/exact                 mean identical ranked list 1.000
+backend agreement all-minilm/english/keyword               mean identical ranked list 1.000
+backend agreement all-minilm/english/hybrid                mean identical ranked list 1.000
+backend agreement all-minilm/english/mmr                   mean identical ranked list 0.205
+backend agreement all-minilm/english/recency               mean identical ranked list 0.600
+backend agreement all-minilm/synthetic/exact               mean identical ranked list 1.000
+backend agreement all-minilm/synthetic/keyword             mean identical ranked list 1.000
+backend agreement all-minilm/synthetic/hybrid              mean identical ranked list 1.000
+backend agreement all-minilm/synthetic/mmr                 mean identical ranked list 0.205
+backend agreement all-minilm/synthetic/recency             mean identical ranked list 0.600
+embedding_models/gurrthspracht/exact: 0.000
+embedding_models/english/exact: 0.000
+embedding_models/synthetic/exact: 0.000

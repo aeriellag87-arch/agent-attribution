@@ -1,0 +1,31 @@
+\begin{table}[h]\centering\small
+\caption{Pre-registered hypotheses and outcomes. ``Partly'' means the hypothesis holds for some of
+the cells it covers, or the confidence intervals overlap.}\label{tab:scorecard}
+\begin{tabularx}{\linewidth}{@{}l>{\raggedright\arraybackslash}Xl@{}}\toprule
+& Hypothesis (abridged) & Outcome\\\midrule
+H1 & Free-probe ordering identifies the model & supported (\FreeOrd, $p=\FreePermP$; complete-only \CoOrd)\\
+H2 & Gurrthspracht input beats English & directional only (CIs overlap)\\
+H3 & System prompt identifiable within model, transfers to a held-out paraphrase & partly (Gemma yes, GPT-4o-mini no; transfer weak)\\
+H4 & Memory transfers its order; memory state identifiable & supported\\
+H5 & Stacks distinguishable; exact vector stores not & latency only; vector stores equivalent as predicted\\
+H6 & Source-order following is model-specific & supported (\FHsixSig/\FHsixCells{} cells)\\
+H7 & Target language moves the verb & Japanese yes; Arabic no\\
+H8 & Multi-task Stage F answers identify the model & supported (\FMultiTaskOne)\\
+H9 & Stream segmentation identifies the model within a backend & supported (\FStrWOC, \FStrWOR)\\
+H10 & Ordering adds to the text baseline & not supported\\
+G1--G3 & Model, language and verb shape associations & supported (coarsened strata; deviation)\\
+G4 & Associations identify the model & supported (\GAsEnCol{} colour, \GAsEnAssoc{} all)\\
+G5 & English colour fingerprint transfers across languages & barely (\GTransferJa--\GTransferAr)\\
+H11 & Sensory families identify the model & supported (all $p=0.01$)\\
+H12 & Right-to-left script weakens mention/position agreement & not supported ($p=\HRtlP$)\\
+H13 & Sensory behaviour separates image-capable models & partly (sound, temporal); confounded with scale\\
+I1 & Claim accuracy reported & \IClaimCorrect\% overall, \IClaimWorst\% for DeepSeek\\
+I2 & Persona adopted & supported (\IPersonaMin--\IPersonaMax\%)\\
+I3 & The self-ID request changes the task answer's order & supported descriptively\\
+I4 & Claims vs.\ behaviour & claims more often right (\ICvbClaim\% vs.\ \ICvbBeh\%); rarely agree\\
+B1 & Battery beats any single stage & trivially (ceiling); not at equal budget\\
+J1 & Self-affinity & code and LLM APIs yes; finance and libraries no\\
+J2 & Open-weight models prefer open source & not supported ($p=\JOpenP$)\\
+J3 & Recommendations identify the model & supported (\JTaskMin--\JTaskMax{} per answer)\\
+J4 & Answer language shifts recommendations & not supported (no Japanese stocks)\\
+\bottomrule\end{tabularx}\end{table}

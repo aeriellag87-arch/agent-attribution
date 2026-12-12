@@ -1,0 +1,21 @@
+# Stage B: system-prompt-family attribution, controlling for model (2 models).
+run_name: stageB
+stage: B
+db: experiments/stageB/trials.sqlite
+challenges: {n: 12, seed: 2026}
+conditions: [english, gurrthspracht]
+prompt_variants: [3]
+output_formats: [json_free]
+reps: 1
+budget: {max_requests: 800, max_generated_tokens: 1500000, cloud_concurrency: 6, ollama_cloud_concurrency: 1, max_cost_usd: 3.0}
+agents:
+  - name: gemma4-31b
+    model: "gemma4:31b-cloud"
+    backend: cloud_via_local
+    sampling: {num_predict: 2048}
+    vary: {system_prompt_family: [neutral, entity_first, evidence_first, chronological, irrelevant], system_prompt_variant: [0, 1, 2]}
+  - name: or-gpt-4o-mini
+    model: "openai/gpt-4o-mini"
+    backend: openrouter
+    sampling: {num_predict: 600}
+    vary: {system_prompt_family: [neutral, entity_first, evidence_first, chronological, irrelevant], system_prompt_variant: [0, 1, 2]}

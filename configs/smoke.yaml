@@ -1,0 +1,13 @@
+run_name: smoke
+stage: smoke
+db: experiments/smoke/trials.sqlite
+challenges: {n: 4, seed: 2026}
+conditions: [english, gurrthspracht]
+reps: 1
+budget: {max_requests: 60, max_generated_tokens: 60000, cloud_concurrency: 4}
+agents:
+  - {name: llama3.2-3b, model: "llama3.2:3b", backend: local, sampling: {num_predict: 300}}
+  - {name: llama3.2-3b-decoder-schema, model: "llama3.2:3b", backend: local, output_mode: decoder_schema, sampling: {num_predict: 300}}
+  - {name: gpt-oss-20b-cloud, model: "gpt-oss:20b-cloud", backend: cloud_via_local, sampling: {num_predict: 2048, think: low}}
+  - {name: glm-5.3-flash, model: "glm-5.3-flash:cloud", backend: cloud_via_local, sampling: {num_predict: 2048, think: false}}
+  - {name: gemma4-31b, model: "gemma4:31b-cloud", backend: cloud_via_local, sampling: {num_predict: 2048}}

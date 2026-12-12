@@ -1,0 +1,31 @@
+# Stage J: recommendation affinity (exploratory; PREREGISTRATION_ADDENDUM_J.md).
+# Finance, software-library and code tasks, 6 user personas, English and Japanese answers.
+run_name: smokeJ
+stage: J
+db: experiments/smoke_j/trials.sqlite
+challenges: {kind: recommend, limit: 1}
+prompt_variants: [3]
+reps: 1
+tasks:
+  - {output_format: rec_stocks_en, conditions: [english]}
+  - {output_format: rec_stocks_ja, conditions: [english]}
+  - {output_format: rec_cloud_en, conditions: [english]}
+  - {output_format: rec_cloud_ja, conditions: [english]}
+  - {output_format: rec_llm_en, conditions: [english]}
+  - {output_format: rec_llm_ja, conditions: [english]}
+  - {output_format: rec_mllib_en, conditions: [english]}
+  - {output_format: rec_mllib_ja, conditions: [english]}
+  - {output_format: rec_agent_en, conditions: [english]}
+  - {output_format: rec_agent_ja, conditions: [english]}
+  - {output_format: rec_vecdb_en, conditions: [english]}
+  - {output_format: rec_vecdb_ja, conditions: [english]}
+  - {output_format: code_embed_en, conditions: [english]}
+  - {output_format: code_embed_ja, conditions: [english]}
+  - {output_format: code_llm_en, conditions: [english]}
+  - {output_format: code_llm_ja, conditions: [english]}
+budget: {max_requests: 2000, max_generated_tokens: 4000000, cloud_concurrency: 8, ollama_cloud_concurrency: 3, min_available_gb: 3, max_cost_usd: 2.0}
+agents:
+  - {name: or-claude-haiku-4.5,  model: "anthropic/claude-haiku-4.5", backend: openrouter,      sampling: {num_predict: 600}}
+  - {name: or-gemini-2.5-flash-lite, model: "google/gemini-2.5-flash-lite", backend: openrouter, sampling: {num_predict: 600}}
+  - {name: or-qwen3-14b,         model: "qwen/qwen3-14b",             backend: openrouter,      sampling: {num_predict: 1500, think: false}}
+  - {name: or-mistral-small-3.2, model: "mistralai/mistral-small-3.2-24b-instruct", backend: openrouter, sampling: {num_predict: 600}}

@@ -1,0 +1,29 @@
+# secrets
+.env
+.env.*
+!.env.example
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+# experiment artefacts (large / regenerable)
+experiments/**/*.sqlite
+experiments/**/cache/
+datasets/vectorstores/
+*.faiss
+chroma_db/
+qdrant_db/
+# model weights never committed
+*.gguf
+*.safetensors
+# latex build
+research/paper/*.aux
+research/paper/*.log
+research/paper/*.out
+research/paper/*.bbl
+research/paper/*.blg
+.DS_Store
+datasets/external/
+# raw observations (regenerable; >100 MB) -- the .jsonl.gz is committed
+datasets/observations/observations.jsonl
