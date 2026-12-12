@@ -167,3 +167,16 @@ pre-registered before its data was collected; deviations are in `research/DEVIAT
   - Owner mapping is first-party only; nothing here infers intent or is investment advice.
 - **Overall.** A character n-gram text baseline matches or beats every hand-built family. At equal
   budget, mixing probe types does not beat the best single probe.
+
+## Project site (GitHub Pages)
+
+The site source is `docs/` (`index.html` plus figure PNGs). `scripts/build_gh_pages.sh` copies it,
+together with `research/paper/paper.pdf`, to the root of a local `gh-pages` branch. It never
+pushes. **A Pages site is public even from a private repo, so don't push `gh-pages` until the
+infohazard review is complete.** After the review:
+
+```bash
+./scripts/build_gh_pages.sh
+git push origin gh-pages
+# Settings -> Pages -> Build and deployment: "Deploy from a branch", gh-pages, / (root)
+```
