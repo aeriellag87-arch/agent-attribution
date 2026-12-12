@@ -1,13 +1,13 @@
 # Fdb version 4
-["bibtex paper"] 1797021106.63815 "paper.aux" "paper.bbl" "paper" 1797070920.81085 0
+["bibtex paper"] 1797071579.96997 "paper.aux" "paper.bbl" "paper" 1797071629.23751 0
   "./refs.bib" 1797012011.78138 2110 b9f7e5ddf498a66d39813ed0113fbd3c ""
   "/usr/local/texlive/2025/texmf-dist/bibtex/bst/natbib/plainnat.bst" 1233624470 26816 ffe5423d2019860bad9f54bc402fac15 ""
-  "paper.aux" 1797070920.4545 10644 5ed31ec6d37ca61bd0091678fe34684a "lualatex"
+  "paper.aux" 1797071628.83857 10644 5750d2f548ae1a49678ce846a0e94b9a "lualatex"
   (generated)
   "paper.bbl"
   "paper.blg"
   (rewritten before read)
-["lualatex"] 1797070918.72708 "paper.tex" "paper.pdf" "paper" 1797070920.81099 0
+["lualatex"] 1797071627.02247 "paper.tex" "paper.pdf" "paper" 1797071629.23766 0
   "/Users/a/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmmono10-regular.luc" 1768147240.34944 81837 7091cab214959897276971ec5ae174a1 ""
   "/Users/a/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-bold.luc" 1768147239.96069 128410 3f752579a721aabb697cb5411c2b5223 ""
   "/Users/a/Library/texlive/2025/texmf-var/luatex-cache/generic/fonts/otl/lmroman10-regular.luc" 1768147091.45053 127327 1c39dfa079191ba7430719f0296074a7 ""
@@ -305,7 +305,7 @@
   "abstract.tex" 1797020254.74253 1696 62e76e658ee171a02da61094e6011aff ""
   "apart.sty" 1797013161.42738 6420 ce8f68b55d43ac3eb5d5e91f54edcf13 ""
   "appendix.tex" 1797020231.83792 10907 320bebef7be12cb7c2dc0714afcb85fe ""
-  "body.tex" 1797020276.82333 20632 7a38a4d6c0bcf7d61d9af71a63244822 ""
+  "body.tex" 1797071577.57107 21275 4ea1373c8a56f70a210d5665378dffa3 ""
   "figures/anchoring_map.pdf" 1797070917.3508 18561 5b29fb3065f1d337717a1a2124f55166 ""
   "figures/assoc_colours.pdf" 1797070918.09394 23793 aee955473edd5d0a08389695a256f886 ""
   "figures/batch_curves.pdf" 1797070917.2552 16286 1b5739b8e42cce245b789e8e6d31a3ac ""
@@ -317,10 +317,10 @@
   "figures/sensory.pdf" 1797070918.33313 22723 e3d10a9a07bd7ffcbcc34ee0dc6c48a8 ""
   "figures/tokenizer_map.pdf" 1797070917.92045 19285 41a14e0a4d60d9ae788965eb48805bbe ""
   "numbers.tex" 1797020071.32298 41258 01fe6fb188cfd41adec9fafc9c054ef6 ""
-  "paper.aux" 1797070920.4545 10644 5ed31ec6d37ca61bd0091678fe34684a "lualatex"
-  "paper.bbl" 1797021106.76077 2533 8f28c1724d37b4ee97d339a65d289587 "bibtex paper"
-  "paper.out" 1797070920.45549 2954 571a698b7137761044059d77b2efc377 "lualatex"
-  "paper.tex" 1797021117.39787 960 00e85c4a7848e74deb75f85c4029b6fa ""
+  "paper.aux" 1797071628.83857 10644 5750d2f548ae1a49678ce846a0e94b9a "lualatex"
+  "paper.bbl" 1797071580.09196 2533 8f28c1724d37b4ee97d339a65d289587 "bibtex paper"
+  "paper.out" 1797071628.83974 2954 571a698b7137761044059d77b2efc377 "lualatex"
+  "paper.tex" 1797071626.89142 944 b429f77a6a6ed3dd63612ae2f2c95842 ""
   "probes_table.tex" 1797018222.37212 1589 727a1f748fff088e34c3648db23240af ""
   "scorecard.tex" 1797020243.46343 2562 d648200b3ab023c8789dbe21e1262e93 ""
   (generated)

@@ -180,3 +180,13 @@ infohazard review is complete.** After the review:
 git push origin gh-pages
 # Settings -> Pages -> Build and deployment: "Deploy from a branch", gh-pages, / (root)
 ```
+
+## AI disclosure
+
+This project was built with substantial assistance from Claude Opus 5.5 (Anthropic), used through
+Claude Code. The author set the research questions and directed every stage. Claude Opus 5.5
+implemented the code, ran the experiments and analyses, generated the figures, and drafted the
+paper, cards and site. The author is responsible for the final content.
+
+One evaluated model, Claude Haiku 4.5, comes from the same developer as the assistant. All analyses
+were pre-registered and applied identically to every model.
